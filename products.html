@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Listing - Task 4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="index.html">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="notes.html">Notes App</a>
+      <a href="products.html">Products</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Product Listing</h2>
+
+    <div class="controls">
+      <label for="categoryFilter">Category:</label>
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Books">Books</option>
+      </select>
+
+      <label for="priceFilter">Max Price:</label>
+      <select id="priceFilter">
+        <option value="1000">Any</option>
+        <option value="20">Under $20</option>
+        <option value="50">Under $50</option>
+        <option value="100">Under $100</option>
+      </select>
+
+      <label for="sortBy">Sort by:</label>
+      <select id="sortBy">
+        <option value="default">Default</option>
+        <option value="priceLow">Price: Low to High</option>
+        <option value="priceHigh">Price: High to Low</option>
+        <option value="rating">Rating</option>
+      </select>
+    </div>
+
+    <div class="project-grid" id="productGrid"></div>
+  </section>
+
+  <footer>
+    <p>ApexPlanet Internship - Task 4</p>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
